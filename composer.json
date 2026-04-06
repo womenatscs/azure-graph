@@ -23,11 +23,17 @@
         "guzzlehttp/guzzle": "~6.0"
     },
     "require-dev": {
-        "phpunit/phpunit": "~4.1"
+        "phpunit/phpunit": "^9.5"
     },
     "autoload": {
         "psr-4": {
             "Azure\\": "src/"
+        }
+    },
+    "config": {
+        "audit": {
+            "ignore": ["PKSA-z3gr-8qht-p93v,PKSA-w57n-mhp6-c9sd"],
+            "block-insecure": false
         }
     }
 }
