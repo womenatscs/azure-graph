@@ -28,7 +28,7 @@ class Users extends AbstractApi implements EntityInterface
      */
     public function immutable($immutableId)
     {
-        return $this->get('users', ['$filter' => "immutableId eq '{$immutableId}'"]);
+        return $this->get('users', ['$filter' => "immutableId eq '{$immutableId}'", '$top' => 1]);
     }
 
     /**
